@@ -16,6 +16,7 @@ def signup():
     if len(password) < 6:
         print("Password must be at least 6 characters.")
         return
+    
 
     conn = connect_db()
     cursor = conn.cursor()
